@@ -1,0 +1,3 @@
+title,slug,category,tags,thumbnailUrl,gameUrl,orientation,aspectRatio,featured,allowPopups,addedAt,description,howTo
+Example GameDistribution Game,example-gd-game,racing,car|3d,https://REPLACE-WITH-THUMBNAIL-URL.jpg,https://html5.gamedistribution.com/REPLACE_GAME_ID/?gd_sdk_referrer_url={PAGE_URL},landscape,16:9,false,true,2026-12-05,"Write 2-3 original sentences about this game.","Arrow keys to drive, Space to brake."
+Example GameMonetize Game,example-gm-game,puzzle,match3|casual,https://REPLACE-WITH-THUMBNAIL-URL.jpg,https://html5.gamemonetize.com/REPLACE_GAME_ID/,landscape,4:3,false,true,2026-12-05,"Write 2-3 original sentences about this game.","Click and drag to match three."

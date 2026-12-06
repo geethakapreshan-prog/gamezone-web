@@ -1,0 +1,110 @@
+[
+  {
+    "title": "Ninja Dash",
+    "slug": "ninja-dash",
+    "category": "action",
+    "tags": [
+      "ninja",
+      "platformer"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/placeholder/",
+    "orientation": "landscape",
+    "featured": false,
+    "plays": 58000,
+    "emoji": "🥷",
+    "addedAt": "2026-07-19",
+    "howTo": "Placeholder entry. Add controls here.",
+    "description": "Sample placeholder action game."
+  },
+  {
+    "title": "Drift King",
+    "slug": "drift-king",
+    "category": "racing",
+    "tags": [
+      "car",
+      "drift"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/placeholder/",
+    "orientation": "landscape",
+    "featured": false,
+    "plays": 33100,
+    "emoji": "🚗",
+    "addedAt": "2026-11-25",
+    "howTo": "Placeholder entry. Add controls here.",
+    "description": "Sample placeholder racing game."
+  },
+  {
+    "title": "Block Logic",
+    "slug": "block-logic",
+    "category": "puzzle",
+    "tags": [
+      "blocks",
+      "logic"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/placeholder/",
+    "orientation": "landscape",
+    "featured": false,
+    "plays": 19500,
+    "emoji": "🧱",
+    "addedAt": "2026-06-08",
+    "howTo": "Placeholder entry. Add controls here.",
+    "description": "Sample placeholder puzzle game."
+  },
+  {
+    "title": "Bubble Pop",
+    "slug": "bubble-pop",
+    "category": "arcade",
+    "tags": [
+      "bubbles",
+      "casual"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/placeholder/",
+    "orientation": "portrait",
+    "featured": false,
+    "plays": 84200,
+    "emoji": "🫧",
+    "addedAt": "2026-05-22",
+    "howTo": "Placeholder entry. Add controls here.",
+    "description": "Sample placeholder portrait game."
+  },
+  {
+    "title": "Hoop Shot",
+    "slug": "hoop-shot",
+    "category": "skill",
+    "tags": [
+      "basketball",
+      "sports"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/placeholder/",
+    "orientation": "portrait",
+    "featured": false,
+    "plays": 27600,
+    "emoji": "🏀",
+    "addedAt": "2026-10-30",
+    "howTo": "Placeholder entry. Add controls here.",
+    "description": "Sample placeholder skill game."
+  },
+  {
+    "title": "Tank Twins",
+    "slug": "tank-twins",
+    "category": "2-player",
+    "tags": [
+      "tanks",
+      "versus"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/placeholder/",
+    "orientation": "landscape",
+    "featured": false,
+    "plays": 45700,
+    "emoji": "💥",
+    "addedAt": "2026-11-30",
+    "howTo": "Placeholder entry. Add controls here.",
+    "description": "Sample placeholder 2-player game."
+  }
+]

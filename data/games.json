@@ -1,0 +1,160 @@
+[
+  {
+    "title": "Star Blaster",
+    "slug": "star-blaster",
+    "category": "action",
+    "tags": [
+      "space",
+      "shooter"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/star-blaster/",
+    "orientation": "landscape",
+    "featured": true,
+    "plays": 0,
+    "emoji": "🚀",
+    "addedAt": "2026-11-28",
+    "howTo": "Move with the arrow keys, A/D, or drag. Your ship fires automatically. Don't let a rock hit you or slip past.",
+    "description": "Star Blaster is a quick space shooter. Your ship fires on its own, so the skill is in positioning. Rocks arrive faster as your score rises, and the run ends if one hits you or slips past.",
+    "supportsMute": true
+  },
+  {
+    "title": "Lane Rush",
+    "slug": "lane-rush",
+    "category": "racing",
+    "tags": [
+      "car",
+      "traffic",
+      "endless"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/lane-rush/",
+    "orientation": "landscape",
+    "featured": true,
+    "plays": 0,
+    "emoji": "🏎️",
+    "addedAt": "2026-09-14",
+    "howTo": "Switch lanes with the left and right arrows, A/D, or by tapping either side.",
+    "description": "Lane Rush is an endless traffic dodger on a three-lane road. Every car you pass adds a point and raises the speed, so plan your next lane change early.",
+    "supportsMute": true
+  },
+  {
+    "title": "Memory Match",
+    "slug": "memory-match",
+    "category": "puzzle",
+    "tags": [
+      "cards",
+      "brain",
+      "relax"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/memory-match/",
+    "orientation": "landscape",
+    "featured": true,
+    "plays": 0,
+    "emoji": "🧠",
+    "addedAt": "2026-11-20",
+    "howTo": "Tap or click two cards to flip them. Match all eight pairs.",
+    "description": "Memory Match hides eight pairs behind sixteen cards. Remember what you have seen and clear the board in as few moves as you can.",
+    "supportsMute": true
+  },
+  {
+    "title": "Snack Snake",
+    "slug": "snack-snake",
+    "category": "arcade",
+    "tags": [
+      "snake",
+      "classic",
+      "retro"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/snack-snake/",
+    "orientation": "landscape",
+    "featured": true,
+    "plays": 0,
+    "emoji": "🐍",
+    "addedAt": "2026-08-02",
+    "howTo": "Steer with arrows or WASD, or tap where you want to turn.",
+    "description": "Snack Snake is a take on the classic grid snake game. Each snack makes you longer, which makes the walls and your own tail harder to avoid.",
+    "supportsMute": true
+  },
+  {
+    "title": "Perfect Stop",
+    "slug": "perfect-stop",
+    "category": "skill",
+    "tags": [
+      "timing",
+      "one-button",
+      "reflex"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/perfect-stop/",
+    "orientation": "landscape",
+    "featured": true,
+    "plays": 0,
+    "emoji": "🎯",
+    "addedAt": "2026-12-01",
+    "howTo": "Press any key or tap when the marker is inside the green zone.",
+    "description": "Perfect Stop tests your timing with a single button. Each success shrinks the target and speeds up the marker. How long can your streak last?",
+    "supportsMute": true
+  },
+  {
+    "title": "Paddle Duel",
+    "slug": "paddle-duel",
+    "category": "2-player",
+    "tags": [
+      "pong",
+      "multiplayer",
+      "versus"
+    ],
+    "thumbnailUrl": "",
+    "gameUrl": "/games/paddle-duel/",
+    "orientation": "landscape",
+    "featured": false,
+    "plays": 0,
+    "emoji": "🏓",
+    "addedAt": "2026-10-11",
+    "howTo": "Player 1 uses W and S, player 2 uses the arrow keys. On touch screens drag your own half. First to 7 wins.",
+    "description": "Paddle Duel is a two-player table tennis match on one device. The ball speeds up with every return, and the first player to seven points wins.",
+    "supportsMute": true
+  },
+  {
+    "title": "Lunar Scrub",
+    "slug": "lunar-scrub",
+    "category": "arcade",
+    "tags": [
+      "3d",
+      "clicker",
+      "moon",
+      "space"
+    ],
+    "thumbnailUrl": "https://img.gamemonetize.com/cj7pqr02rz4krrlsx5i1hcx3geuq0r53/512x384.jpg",
+    "gameUrl": "https://html5.gamemonetize.co/cj7pqr02rz4krrlsx5i1hcx3geuq0r53/",
+    "orientation": "landscape",
+    "aspectRatio": "16:9",
+    "featured": false,
+    "allowPopups": true,
+    "addedAt": "2026-12-05",
+    "description": "Clean dusty lunar surfaces using your scrubbing gear and send collected debris to the recycler. Upgrade your tools as you clear more of the moon.",
+    "howTo": "Use your mouse or touch controls to scrub dust and manage upgrades."
+  },
+  {
+    "title": "Potato Peeler Tycoon",
+    "slug": "potato-peeler-tycoon",
+    "category": "arcade",
+    "tags": [
+      "3d",
+      "clicker",
+      "potato"
+    ],
+    "thumbnailUrl": "https://img.gamedistribution.com/fb3fdb8bf5934d88ac44e04fae172876-512x512.jpg",
+    "gameUrl": "https://html5.gamedistribution.com/fb3fdb8bf5934d88ac44e04fae172876/?gd_sdk_referrer_url=https://gamedistribution.com/games/potato-peeler-tycoon/",
+    "orientation": "landscape",
+    "aspectRatio": "16:9",
+    "featured": false,
+    "allowPopups": true,
+    "addedAt": "2026-12-06",
+    "description": "Grab a knife and start peeling! Potato Peeler Tycoon is a satisfying idle game where every potato you peel earns you coins. Drag across the potato to strip away its skin and move on to the next one from the huge pile behind you. Spend your coins on better tools, from a kitchen knife to a giant peeler, unlock the spinning stand and buy peeling machines that work for you. Keep an eye out for the rare Golden Potato, which pays 5× coins, and grow your little kitchen into a potato peeling factory!",
+    "howTo": "Mouse / Touch: - Drag across the potato to peel it - Drag in empty space to turn the potato - On the spinning stand: hold the blade on the potato and move it up and down - Click / tap the buttons to buy upgrades, tools and machines."
+  }
+]
